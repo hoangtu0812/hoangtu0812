@@ -1,68 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 280" width="1080" height="280" role="img" aria-labelledby="title desc">
-  <title id="title">Hi, I'm Ben! Pham Hoang Tu, Software Engineer</title>
-  <desc id="desc">A lighthouse overlooks the sea at sunset on the coast of Vietnam.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210" role="img" aria-labelledby="title">
+  <title id="title">Pham Hoang Tu (Ben) · Software Engineer</title>
   <defs>
-    <radialGradient id="sky" cx="73%" cy="71%" r="56%" gradientTransform="translate(0 -0.71) scale(1 2)">
-      <stop stop-color="#ffb477"/>
-      <stop offset=".22" stop-color="#448f9e"/>
-      <stop offset=".55" stop-color="#154562"/>
-      <stop offset="1" stop-color="#0b2037"/>
-    </radialGradient>
-    <linearGradient id="sun" x2="0" y2="1">
-      <stop stop-color="#fff5b8"/>
-      <stop offset="1" stop-color="#ff975b"/>
+    <linearGradient id="bg" x2="1" y2=".4">
+      <stop stop-color="#102e4a"/>
+      <stop offset=".52" stop-color="#10172e"/>
+      <stop offset="1" stop-color="#282058"/>
     </linearGradient>
-    <linearGradient id="sea" x2="0" y2="1">
-      <stop stop-color="#287e8e"/>
-      <stop offset="1" stop-color="#0a233c"/>
-    </linearGradient>
-    <linearGradient id="shade">
-      <stop offset=".45" stop-color="#0b2037"/>
-      <stop offset=".68" stop-color="#0b2037" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="beam">
-      <stop stop-color="#ffefac" stop-opacity="0"/>
-      <stop offset="1" stop-color="#ffefac" stop-opacity=".55"/>
-    </linearGradient>
-    <clipPath id="frame"><rect width="1080" height="280" rx="20"/></clipPath>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.1" fill="#9fc2ff" opacity=".18"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1000" height="210" rx="18"/></clipPath>
+    <clipPath id="typed"><rect class="typing" x="341" y="120" width="317" height="50"/></clipPath>
   </defs>
-
-  <g clip-path="url(#frame)">
-    <rect width="1080" height="280" fill="url(#sky)"/>
-    <g fill="#ccfffa">
-      <circle cx="587" cy="46" r="1.7"/><circle cx="675" cy="29" r="1"/>
-      <circle cx="719" cy="75" r="1.2"/><circle cx="853" cy="39" r="1.4"/>
-      <circle cx="1032" cy="59" r="1"/><circle cx="1007" cy="117" r="1.6"/>
-      <path d="M636 79l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM896 97l1 4 4 1-4 1-1 4-1-4-4-1 4-1z"/>
+  <style>
+    .typing { animation: type 6s steps(17) infinite }
+    .cursor { animation: blink 1s steps(2) infinite }
+    @keyframes type {
+      0%, 55%, 100% { transform: translateX(0) }
+      72%, 76% { transform: translateX(-317px) }
+    }
+    @keyframes blink { 50% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) {
+      .typing, .cursor { animation: none }
+    }
+  </style>
+  <g clip-path="url(#edge)">
+    <rect width="1000" height="210" fill="url(#bg)"/>
+    <rect width="1000" height="210" fill="url(#dots)"/>
+    <g fill="none" stroke-width="2">
+      <path stroke="#4cdde3" opacity=".4" d="M0 68h83l39 39h55M0 83h74l62 62h39l65 65M0 168h64l42 42"/>
+      <path stroke="#aa90ff" opacity=".52" d="M1000 148h-83l-39-39h-55m177 24h-74l-62-62h-39L754 0m246 48h-69L883 0"/>
     </g>
-    <circle cx="789" cy="165" r="68" fill="#ffd28a" opacity=".12"/>
-    <circle cx="789" cy="165" r="53" fill="url(#sun)"/>
-    <path fill="#ffe1ac" opacity=".65" d="M690 151h82l-17 3h-51zm106 20h83l-4 2h-70zm-67 9h55l-6 2h-42z"/>
-    <path fill="#2d677a" d="M404 201V110l142 40 44-17 44 24 27 6 23 15 22-7 35 14 37 16zm414 0 40-25 23-5 29-21 52 6 66-40 52 14v71z"/>
-    <path fill="#153e56" d="M394 201v-52l110-27 94 40 46 4 37 19 25 4 22 12zm476 0 52-28 68-4 59-24 31 2v54z"/>
-    <path fill="url(#sea)" d="M0 200h1080v80H0z"/>
-    <path stroke="#73d2cd" stroke-width="2" stroke-linecap="round" opacity=".62"
-          d="M585 203h152m96 0h68m-266 12h61m19 0h22m95 9h71m-280 9h92m-52 13h20m31 15h48m47-13h44m-282 6h31"/>
-    <path stroke="#ffce89" stroke-width="3" stroke-linecap="round"
-          d="M742 202h94m-79 6h58m-76 6h27m15 0h47m-67 7h43m-27 8h40m-63 9h31m2 10h14m-33 11h15"/>
-
-    <!-- Lighthouse and headland -->
-    <path fill="url(#beam)" d="M663 10l286 62v10L663 116z"/>
-    <path fill="#f4e6ca" d="M941 91h24l10 94h-44z"/>
-    <path fill="#ee7756" d="M939 110h28l2 19h-32zm-4 39h36l2 19h-40z"/>
-    <path fill="#0b2037" opacity=".32" d="M956 91h9l10 94h-19z"/>
-    <path fill="#0b2037" d="M934 85h38v8h-38zm6-20h26v21h-26zm-4 0 17-13 17 13zm15-20h4v11h-4zm-2 54h6v9h-6zm0 36h6v9h-6z"/>
-    <path fill="#ffe49a" d="M944 69h7v13h-7zm11 0h7v13h-7z"/>
-    <path fill="#0b2037" d="M800 280l31-16 21-3 24-18 23-4 10-11-16-4-35 2 16-11 20-4 23-26 34-11 27 4 21 14 34 3 47-23v108z"/>
-    <path fill="#21566a" d="M874 215l20-4 23-26 34-11-24 15-12 18zm-22 46 24-18 23-4 23-12-11 14z"/>
-    <path fill="#0b2037" d="M0 238q210 52 389 14t311 28H0z"/>
-    <rect width="1080" height="280" fill="url(#shade)"/>
-
-    <g font-family="Arial, Helvetica, sans-serif">
-      <path d="M65 55l12 10-12 10m20 0h14" fill="none" stroke="#69e3cf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="114" y="75" font-size="28" fill="#69e3cf" font-weight="bold">Hi, I'm Ben!</text>
-      <text x="60" y="157" font-size="68" font-weight="bold" letter-spacing="-2" fill="#f8fafc">Pham Hoang Tu</text>
-      <text x="64" y="216" font-size="34" fill="#c2dfef">Software Engineer</text>
+    <g fill="#5ce4ee">
+      <circle cx="177" cy="107" r="4"/><circle cx="175" cy="145" r="4"/><circle cx="64" cy="168" r="4"/>
+    </g>
+    <g fill="#bfa5ff">
+      <circle cx="823" cy="109" r="4"/><circle cx="825" cy="71" r="4"/><circle cx="931" cy="48" r="4"/>
+    </g>
+    <text x="500" y="103" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="61" font-weight="bold" letter-spacing="-2" fill="#f7faff">Pham Hoang Tu <tspan fill="#bcaaff">(Ben)</tspan></text>
+    <g font-family="Menlo, Consolas, monospace" font-size="31" fill="#65e1f7">
+      <text x="303" y="158" font-weight="bold">&gt;</text>
+      <text clip-path="url(#typed)" x="341" y="158" textLength="317" lengthAdjust="spacingAndGlyphs">Software Engineer</text>
+      <g class="typing">
+        <path class="cursor" d="M661 161h18" stroke="#65e1f7" stroke-width="4"/>
+      </g>
     </g>
   </g>
 </svg>

@@ -1,20 +1,82 @@
 <p align="center">
-  <img src="./assets/profile.svg" width="100%" alt="Hi, I'm Ben! Pham Hoang Tu, Software Engineer" />
+  <img src="./assets/profile.svg" width="100%" alt="Pham Hoang Tu (Ben) · Software Engineer" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hoangtupham0812/"><strong>LinkedIn</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/hoangtu0812"><strong>GitHub</strong></a>
-  &nbsp; · &nbsp;
-  <a href="mailto:hoangtu0812@gmail.com"><strong>Email</strong></a>
+  <a href="https://www.linkedin.com/in/hoangtupham0812/"><img src="./assets/badges/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://github.com/hoangtu0812"><img src="./assets/badges/github.svg" alt="GitHub" /></a>
+  <a href="mailto:hoangtu0812@gmail.com"><img src="./assets/badges/email.svg" alt="Email" /></a>
 </p>
+
+## 👋 About Me
 
 I'm a software engineer from **Quang Ngai, Vietnam**, working at **Petrovietnam Refining and Petrochemical Corporation (BSR)**. My background is in SAP development with ABAP, CAP, and BTP.
 
-These days, I'm building backend services with **Go** and **Python** and exploring how large language models can automate everyday tasks. I also enjoy building web and mobile apps.
+- ⚙️ I build backend services and APIs with **Go** and **Python**.
+- 🧠 I'm exploring how **large language models** can automate everyday tasks.
+- 📱 I also enjoy building web and mobile apps with **React**, **React Native**, and **Flutter**.
 
-## Learning notes in Vietnamese
+## 🛠️ Tech Stack
+
+<!-- Brand icons from https://github.com/simple-icons/simple-icons/tree/11.15.0/icons -->
+<table>
+  <tr>
+    <th align="left">SAP</th>
+    <td>
+      <img src="./assets/badges/sap-abap.svg" alt="SAP ABAP" />
+      <img src="./assets/badges/sap-cap.svg" alt="SAP CAP" />
+      <img src="./assets/badges/sap-btp.svg" alt="SAP BTP" />
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Backend</th>
+    <td>
+      <img src="./assets/badges/go.svg" alt="Go" />
+      <img src="./assets/badges/python.svg" alt="Python" />
+      <img src="./assets/badges/nodejs.svg" alt="Node.js" />
+      <img src="./assets/badges/rest-api.svg" alt="REST API" />
+      <img src="./assets/badges/graphql.svg" alt="GraphQL" />
+    </td>
+  </tr>
+  <tr>
+    <th align="left">AI &amp; ML</th>
+    <td>
+      <img src="./assets/badges/pytorch.svg" alt="PyTorch" />
+      <img src="./assets/badges/tensorflow.svg" alt="TensorFlow" />
+      <img src="./assets/badges/scikit-learn.svg" alt="scikit-learn" />
+      <img src="./assets/badges/openai.svg" alt="OpenAI" />
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Web</th>
+    <td>
+      <img src="./assets/badges/html5.svg" alt="HTML5" />
+      <img src="./assets/badges/css3.svg" alt="CSS3" />
+      <img src="./assets/badges/javascript.svg" alt="JavaScript" />
+      <img src="./assets/badges/typescript.svg" alt="TypeScript" />
+      <img src="./assets/badges/react.svg" alt="React" />
+      <img src="./assets/badges/nextjs.svg" alt="Next.js" />
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Mobile</th>
+    <td>
+      <img src="./assets/badges/flutter.svg" alt="Flutter" />
+      <img src="./assets/badges/react-native.svg" alt="React Native" />
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Tools</th>
+    <td>
+      <img src="./assets/badges/git.svg" alt="Git" />
+      <img src="./assets/badges/docker.svg" alt="Docker" />
+      <img src="./assets/badges/linux.svg" alt="Linux" />
+      <img src="./assets/badges/vs-code.svg" alt="VS Code" />
+    </td>
+  </tr>
+</table>
+
+## 📚 Learning Notes (VI)
 
 The SAP, Go, and Python projects use the same task manager to show how each stack handles permissions for users and admins.
 
@@ -28,11 +90,3 @@ The SAP, Go, and Python projects use the same task manager to show how each stac
 | [**Git**](./Git/ROADMAP.md) | Branching, merges, code review | [GitHub Flow and releases](./Git/21_capstone_project.md) |
 
 **UIT coursework** · [Graph coloring exercises in Java](./UIT/CS106.F31.CN2.TTNT/)
-
-## Tech stack
-
-- **SAP** · ABAP, CAP, BTP
-- **Backend** · Go, Python, Node.js, REST, GraphQL
-- **AI & machine learning** · PyTorch, TensorFlow, scikit-learn, OpenAI
-- **Web & mobile** · HTML, CSS, JavaScript, TypeScript, React, Next.js, Flutter, React Native
-- **Tools** · Git, Docker, Linux, VS Code
