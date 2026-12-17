@@ -1,49 +1,257 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="504" viewBox="0 0 360 168" role="img" aria-labelledby="title description">
   <title id="title">Pham Hoang Tu (Ben) · Software Engineer</title>
+  <desc id="description">A moonlit coastal town outside Ben's workspace. A terminal types on the monitor and a ginger cat naps beside a steaming mug.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2=".4">
-      <stop stop-color="#102e4a"/>
-      <stop offset=".52" stop-color="#10172e"/>
-      <stop offset="1" stop-color="#282058"/>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#14162f"/><stop offset="1" stop-color="#353056"/>
     </linearGradient>
-    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="11" cy="11" r="1.1" fill="#9fc2ff" opacity=".18"/>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#252864"/><stop offset=".56" stop-color="#5953ae"/><stop offset="1" stop-color="#ef86a8"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="#ffce75" stop-opacity=".38"/><stop offset="1" stop-color="#ffab57" stop-opacity=".04"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ffbd65" stop-opacity=".47"/><stop offset="1" stop-color="#ff8465" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="teal">
+      <stop stop-color="#54ffe8" stop-opacity=".24"/><stop offset="1" stop-color="#39a9ef" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="panels" width="25" height="168" patternUnits="userSpaceOnUse">
+      <path fill="#090d29" opacity=".22" d="M0 0h1v168H0z"/>
+      <path fill="#7f83d9" opacity=".05" d="M1 0h2v168H1z"/>
     </pattern>
-    <clipPath id="edge"><rect width="1000" height="210" rx="18"/></clipPath>
-    <clipPath id="typed"><rect class="typing" x="341" y="120" width="317" height="50"/></clipPath>
+    <pattern id="keys" width="5" height="3" patternUnits="userSpaceOnUse">
+      <path fill="#8695bd" d="M0 0h4v2H0z"/>
+    </pattern>
+    <clipPath id="frame"><rect width="360" height="168" rx="5"/></clipPath>
+    <clipPath id="window"><path d="M13 18h75v80H13z"/></clipPath>
+    <clipPath id="command"><rect class="type" x="137" y="86" width="56" height="10"/></clipPath>
+    <path id="star" d="M0 -2h1v2h2v1H1v2H0V1h-2V0h2z"/>
+    <path id="leaf" d="M0 0h4v2h2v5H2V5H0z"/>
+    <g id="book">
+      <path fill="currentColor" d="M0 0h7v24H0z"/>
+      <path fill="#0e1025" opacity=".35" d="M5 0h2v24H5zM0 4h5v2H0zm0 16h5v1H0z"/>
+      <path fill="#fff1c8" d="M0 2h5v1H0zm0 16h5v1H0z"/>
+    </g>
+    <!-- Five by seven lettering for the lightbox -->
+    <path id="P" d="M0 0h4v1h1v3H4v1H1v2H0zM1 1v3h3V1z"/>
+    <path id="H" d="M0 0h1v3h3V0h1v7H4V4H1v3H0z"/>
+    <path id="A" d="M0 1h1V0h3v1h1v6H4V4H1v3H0zM1 1v2h3V1z"/>
+    <path id="M" d="M0 0h1v1h1v1h1V1h1V0h1v7H4V3H3v1H2V3H1v4H0z"/>
+    <path id="O" d="M0 1h1V0h3v1h1v5H4v1H1V6H0zM1 1v5h3V1z"/>
+    <path id="N" d="M0 0h1v1h1v1h1v1h1V0h1v7H4V5H3V4H2V3H1v4H0z"/>
+    <path id="G" d="M0 1h1V0h4v1H1v5h3V4H3V3h2v4H1V6H0z"/>
+    <path id="T" d="M0 0h5v1H3v6H2V1H0z"/>
+    <path id="U" d="M0 0h1v6h3V0h1v6H4v1H1V6H0z"/>
   </defs>
   <style>
-    .typing { animation: type 6s steps(17) infinite }
-    .cursor { animation: blink 1s steps(2) infinite }
-    @keyframes type {
-      0%, 55%, 100% { transform: translateX(0) }
-      72%, 76% { transform: translateX(-317px) }
+    .star { animation: twinkle 3s steps(4) infinite alternate }
+    .late { animation-delay: -2s }
+    .meteor { animation: shoot 10s linear infinite }
+    .wave { animation: shimmer 4s steps(5) infinite alternate }
+    .hand { transform-origin: 298px 28px; animation: tick 60s steps(60) infinite }
+    .type { animation: typing 9s steps(13) infinite }
+    .cursor { animation: blink 1s step-end infinite }
+    .reply { animation: output 9s step-end infinite }
+    .steam { animation: rise 3s steps(8) infinite }
+    .steam.two { animation-delay: -1.5s }
+    .cat { animation: breathe 4s steps(2) infinite alternate }
+    .ear { animation: flick 8s step-end infinite }
+    .tail { transform-origin: 329px 131px; animation: wag 5s steps(5) infinite alternate }
+    @keyframes twinkle { to { opacity: .15 } }
+    @keyframes shoot {
+      0%, 79% { opacity: 0; transform: translate(0,0) }
+      80% { opacity: 1 }
+      87%, 100% { opacity: 0; transform: translate(-60px,30px) }
+    }
+    @keyframes shimmer { to { transform: translateX(3px); opacity: .45 } }
+    @keyframes tick { to { transform: rotate(360deg) } }
+    @keyframes typing {
+      0%, 50%, 85%, 100% { transform: translateX(0) }
+      60%, 65% { transform: translateX(-56px) }
     }
     @keyframes blink { 50% { opacity: 0 } }
-    @media (prefers-reduced-motion: reduce) {
-      .typing, .cursor { animation: none }
+    @keyframes output { 0%, 88% { opacity: 1 } 50% { opacity: 0 } }
+    @keyframes rise {
+      0% { transform: translate(0,3px); opacity: 0 }
+      30% { opacity: .65 }
+      100% { transform: translate(2px,-8px); opacity: 0 }
     }
+    @keyframes breathe { to { transform: translateY(-1px) } }
+    @keyframes flick { 0%, 72%, 77%, 82% { transform: translateY(0) } 69%, 75% { transform: translateY(2px) } }
+    @keyframes wag { 0%, 34% { transform: rotate(0) } 80%, 100% { transform: rotate(-22deg) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
   </style>
-  <g clip-path="url(#edge)">
-    <rect width="1000" height="210" fill="url(#bg)"/>
-    <rect width="1000" height="210" fill="url(#dots)"/>
-    <g fill="none" stroke-width="2">
-      <path stroke="#4cdde3" opacity=".4" d="M0 68h83l39 39h55M0 83h74l62 62h39l65 65M0 168h64l42 42"/>
-      <path stroke="#aa90ff" opacity=".52" d="M1000 148h-83l-39-39h-55m177 24h-74l-62-62h-39L754 0m246 48h-69L883 0"/>
-    </g>
-    <g fill="#5ce4ee">
-      <circle cx="177" cy="107" r="4"/><circle cx="175" cy="145" r="4"/><circle cx="64" cy="168" r="4"/>
-    </g>
-    <g fill="#bfa5ff">
-      <circle cx="823" cy="109" r="4"/><circle cx="825" cy="71" r="4"/><circle cx="931" cy="48" r="4"/>
-    </g>
-    <text x="500" y="103" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="61" font-weight="bold" letter-spacing="-2" fill="#f7faff">Pham Hoang Tu <tspan fill="#bcaaff">(Ben)</tspan></text>
-    <g font-family="Menlo, Consolas, monospace" font-size="31" fill="#65e1f7">
-      <text x="303" y="158" font-weight="bold">&gt;</text>
-      <text clip-path="url(#typed)" x="341" y="158" textLength="317" lengthAdjust="spacingAndGlyphs">Software Engineer</text>
-      <g class="typing">
-        <path class="cursor" d="M661 161h18" stroke="#65e1f7" stroke-width="4"/>
+  <g clip-path="url(#frame)" shape-rendering="crispEdges">
+    <path fill="url(#wall)" d="M0 0h360v168H0z"/>
+    <path fill="url(#panels)" d="M0 0h360v168H0z"/>
+    <ellipse fill="url(#teal)" cx="48" cy="71" rx="89" ry="89"/>
+
+    <!-- Window, moon and the bay -->
+    <path fill="#101129" d="M8 13h85v92H8z"/>
+    <path fill="#51557b" d="M9 14h83v87H9z"/>
+    <g clip-path="url(#window)">
+      <path fill="url(#sky)" d="M13 18h75v80H13z"/>
+      <circle cx="32" cy="37" r="24" fill="url(#halo)"/>
+      <path fill="#fff3c7" d="M28 27h8v2h3v3h2v8h-2v3h-3v2h-8v-2h-3v-3h-2v-8h2v-3h3z"/>
+      <path fill="#ffdfaa" d="M25 36h3v4h4v3h-5v-2h-2zm8-6h3v2h-3z"/>
+      <g fill="#fffae4">
+        <path d="M16 38h1v1h-1zm27-4h1v1h-1zm17-8h1v1h-1zm22 11h1v1h-1zM66 49h1v1h-1zm-28 4h1v1h-1zm35-22h1v1h-1z"/>
+        <use href="#star" x="19" y="24" class="star"/><use href="#star" x="61" y="39" class="star late"/>
+        <use href="#star" x="79" y="23" class="star"/>
+        <path class="meteor" opacity="0" d="M90 20h4v-2h4v-2h4v-2h4v-2h4v1h-3v2h-4v2h-4v2h-4v2h-5z"/>
       </g>
+      <path fill="#9da0ed" opacity=".55" d="M10 47h7v-2h6v2h6v2h7v2H10zm54-5h5v-3h7v2h4v2h8v2H64z"/>
+      <path fill="#53488b" d="M10 63h10v3h8v3h8v4h4v4H10zm44 12h5v-4h5v-3h4v-3h4v-3h6v3h14v12H54z"/>
+      <path fill="#493f88" d="M13 77h75v21H13z"/>
+      <path fill="#9787e9" d="M13 77h75v1H13z"/>
+      <path class="wave" fill="#fbbfa4" d="M24 79h14v1H24zm5 3h12v1H29zm-6 3h9v1h-9zm8 4h6v1h-6zm28-8h7v1h-7zm12-2h7v1h-7z"/>
+      <path fill="#242250" d="M12 71h6v4h7v14h16v-6h6v5h11v-6h7v4h4V74h5v-7h6v12h5v-6h4v26H12z"/>
+      <path fill="#ffa576" d="M15 75h2v2h-2zm56 1h2v2h-2zm5-6h2v1h-2zm0 4h2v1h-2zm6 8h2v1h-2zM42 85h2v1h-2z"/>
+      <path fill="#161932" d="M10 86h9v-6h9v9h5v-4h5v8h8v-2h12v-4h5v5h6v-9h8v5h6v-4h7v15H10z"/>
+      <path fill="#ffdf92" d="M21 83h2v2h-2zm4 4h2v2h-2zm10 2h2v2h-2zm36-4h2v1h-2zm4 6h2v1h-2zm-16-2h2v1h-2z"/>
     </g>
+    <path fill="#151632" d="M10 16h81v2H10zm38 2h5v82h-5zM12 56h78v4H12zM11 98h79v3H11z"/>
+    <path fill="#646492" d="M52 18h1v38h-1zm0 42h1v38h-1zM13 55h35v1H13zm40 0h35v1H53z"/>
+    <path fill="#14132c" d="M5 101h92v8H5z"/>
+    <path fill="#805572" d="M5 100h92v5H5z"/>
+    <path fill="#dc9284" d="M5 100h92v2H5z"/>
+
+    <!-- Backlit nameplate -->
+    <ellipse cx="180" cy="21" rx="105" ry="35" fill="url(#teal)"/>
+    <path fill="#101128" d="M100 10h160v28H100z"/>
+    <path fill="#6c5869" d="M101 9h158v26H101z"/>
+    <path fill="#ffdfa2" d="M103 11h154v22H103z"/>
+    <path fill="#fff0c6" d="M103 11h154v20H103z"/>
+    <g fill="#2a2037" fill-rule="evenodd" transform="translate(107 15) scale(2)">
+      <use href="#P"/><use href="#H" x="6"/><use href="#A" x="12"/><use href="#M" x="18"/>
+      <use href="#H" x="28"/><use href="#O" x="34"/><use href="#A" x="40"/><use href="#N" x="46"/><use href="#G" x="52"/>
+      <use href="#T" x="62"/><use href="#U" x="68"/>
+    </g>
+
+    <!-- Wall clock and shelf -->
+    <g transform="translate(298 28)">
+      <circle cy="2" r="18" fill="#101228"/>
+      <circle r="17" fill="#9a615a"/>
+      <circle r="15" fill="#ffe6ae"/>
+      <path fill="#b97356" d="M-1-14h2v3h-2zm0 25h2v3h-2zM-14-1h3v2h-3zm25 0h3v2h-3z"/>
+      <path d="M-6-5L0 0l8-7" fill="none" stroke="#352541" stroke-width="2"/>
+    </g>
+    <path class="hand" fill="#d95853" d="M298 15h1v16h-1z"/>
+    <circle cx="298" cy="28" r="1.5" fill="#48304d"/>
+    <path fill="#171631" d="M260 80h90v8h-8v4h-5v-4h-63v4h-5v-4h-9z"/>
+    <path fill="#835065" d="M259 78h92v6h-92z"/>
+    <path fill="#e69a77" d="M259 78h92v2h-92z"/>
+    <use href="#book" x="264" y="54" color="#309dbe"/>
+    <use href="#book" transform="translate(271 58) scale(1 .84)" color="#e69a56"/>
+    <use href="#book" transform="translate(278 52) scale(1 1.09)" color="#d75976"/>
+    <use href="#book" transform="translate(285 55) scale(1 .96)" color="#7471d9"/>
+    <use href="#book" transform="translate(292 58) scale(1 .84)" color="#4ab290"/>
+    <use href="#book" transform="translate(299 55) skewX(13)" color="#edb256"/>
+    <path fill="#a45c54" d="M320 64h22v4h-2v10h-18V68h-2z"/>
+    <path fill="#e69067" d="M320 64h22v3h-22zm3 5h10v8h-10z"/>
+    <path stroke="#397264" stroke-width="2" fill="none" d="M331 64V51m0 8h-11v7h-4v22h-4v8m20-37h14v12h2v23"/>
+    <g fill="#329778">
+      <use href="#leaf" x="323" y="54"/><use href="#leaf" x="310" y="64"/><use href="#leaf" x="316" y="72"/>
+      <use href="#leaf" x="310" y="81"/><use href="#leaf" x="306" y="91"/><use href="#leaf" x="338" y="60"/>
+      <use href="#leaf" x="347" y="69"/><use href="#leaf" x="342" y="83"/>
+    </g>
+    <g fill="#69c490">
+      <use href="#leaf" x="326" y="48"/><use href="#leaf" x="334" y="53"/><use href="#leaf" x="317" y="60"/>
+      <use href="#leaf" x="311" y="74"/><use href="#leaf" x="316" y="85"/><use href="#leaf" x="343" y="55"/>
+      <use href="#leaf" x="346" y="76"/><use href="#leaf" x="348" y="91"/>
+    </g>
+
+    <!-- Walnut desk -->
+    <path fill="#16142c" d="M0 124h360v44H0z"/>
+    <path fill="#7f4652" d="M0 125h360v19H0z"/>
+    <path fill="#b86e55" d="M0 126h360v12H0z"/>
+    <path fill="#723d4a" d="M0 128h60v1H0zm72 8h40v1H72zm216 1h65v1h-65zm-70-9h39v1h-39z"/>
+    <path fill="#e8a06b" d="M0 138h360v2H0z"/>
+    <path fill="#59344a" d="M10 145h66v23H10zm274 0h66v23h-66z"/>
+    <path fill="#754253" d="M13 148h60v13H13zm274 0h60v13h-60zM13 164h60v4H13zm274 0h60v4h-60z"/>
+    <path fill="#c5876a" d="M36 152h14v3H36zm274 0h14v3h-14z"/>
+    <path fill="#27213e" d="M77 145h206v23H77z"/>
+    <path fill="#15142c" d="M94 145v9h5v5h7v3h21v-3h7v-5h5v-9h-2v8h-5v4h-7v3h-17v-3h-7v-4h-5v-8z"/>
+
+    <!-- Desk lamp -->
+    <ellipse fill="url(#halo)" cx="102" cy="82" rx="59" ry="64"/>
+    <path fill="url(#light)" d="M89 78h25l24 55H61z"/>
+    <path fill="#362134" d="M71 127h28v5H71zm11-49h5v49h-5zm0-8h20v8H82z"/>
+    <path fill="#b36b51" d="M72 126h25v3H72zm10-48h2v48h-2z"/>
+    <path fill="#e07e47" d="M89 66h5v-5h15v5h5v7h3v5H85v-5h4z"/>
+    <path fill="#ffbb5e" d="M94 61h10v5h4v7H89v-7h5z"/>
+    <path fill="#fff2ae" d="M85 76h32v3H85zm12 3h8v2h-8z"/>
+
+    <!-- Monitor and terminal -->
+    <ellipse cx="180" cy="88" rx="102" ry="77" fill="url(#teal)"/>
+    <path fill="#101226" d="M169 116h22v10h14v4h-50v-4h14z"/>
+    <path fill="#58567a" d="M171 120h18v6h-18zm-15 6h48v2h-48z"/>
+    <path fill="#17162e" d="M116 45h128v77H116z"/>
+    <path fill="#54577d" d="M116 45h128v74H116z"/>
+    <path fill="#9097b7" d="M116 45h128v2H116z"/>
+    <path fill="#302c4a" d="M118 47h124v70H118z"/>
+    <path fill="#10172c" d="M121 50h118v63H121z"/>
+    <path fill="#202b46" d="M121 50h118v9H121z"/>
+    <path fill="#ff767e" d="M125 53h3v3h-3z"/>
+    <path fill="#ffcf74" d="M131 53h3v3h-3z"/>
+    <path fill="#5cd9a4" d="M137 53h3v3h-3zm96 62h3v1h-3z"/>
+    <g font-family="Menlo, Consolas, monospace" font-size="7.2" fill="#ecf1ff" shape-rendering="geometricPrecision">
+      <text x="180" y="56.5" text-anchor="middle" fill="#afbbda" font-size="5.5">ben@quang-ngai ~</text>
+      <text x="127" y="70"><tspan fill="#71ffbd">$ </tspan>whoami</text>
+      <text x="127" y="81" fill="#8be8ff">Ben · Software Engineer</text>
+      <text x="127" y="94" fill="#71ffbd">$</text>
+      <text x="137" y="94" clip-path="url(#command)" textLength="56" lengthAdjust="spacingAndGlyphs">cat stack.txt</text>
+      <g class="type"><path class="cursor" fill="#71ffbd" d="M194 88h4v7h-4z"/></g>
+      <text class="reply" x="127" y="105" fill="#ffcd7c">SAP · Go · Python · AI</text>
+    </g>
+    <path fill="#27233c" d="M133 130h85v7h-85zm92 1h11v6h-11z"/>
+    <path fill="url(#keys)" d="M135 130h81v6h-81z"/>
+    <path fill="#bbc3dc" d="M164 134h21v2h-21zm63-4h7v2h2v3h-11v-3h2z"/>
+    <path fill="#6de2cc" d="M135 134h4v2h-4zm75 0h5v2h-5z"/>
+
+    <!-- Window cactus and notebook -->
+    <path fill="#1e6c60" d="M25 111V86h2v-3h6v3h2v13h4v-9h6v12h-3v3h-7v8H25zM15 93h6v8h5v5h-7v-2h-4z"/>
+    <path fill="#5cc98b" d="M25 86h3v24h-3zm2-3h6v3h-6zm12 7h6v3h-4v8h-2zm-24 3h6v3h-4v7h-2z"/>
+    <path fill="#f18597" d="M27 82v-4h3v2h2v-3h3v6h-8z"/>
+    <path fill="#8e4850" d="M16 109h28v6h-3v16H19v-16h-3z"/>
+    <path fill="#dd825b" d="M16 109h28v4H16zm3 7h15v14H19z"/>
+    <path fill="#ffbf83" d="M17 109h26v1H17zm4 8h2v10h-2z"/>
+    <path fill="#643b52" d="M48 127h28v6H48z"/>
+    <path fill="#eda65b" d="M48 126h28v5H48z"/>
+    <path fill="#f7d7a5" d="M51 127h25v3H51z"/>
+    <path fill="#387480" d="M45 121h27v5H45z"/>
+    <path fill="#a8cebf" d="M48 122h24v3H48z"/>
+
+    <!-- Tea break -->
+    <ellipse fill="url(#halo)" cx="259" cy="126" rx="24" ry="22"/>
+    <g fill="#fff6d9" opacity=".7">
+      <path class="steam" d="M252 114v-5h2v-5h-2v-3h2v3h2v5h-2v5z"/>
+      <path class="steam two" d="M259 114v-3h2v-5h-2v-3h2v3h2v5h-2v3z"/>
+    </g>
+    <path fill="#fce2a9" d="M248 115h17v3h6v10h-6v3h-15v-2h-2zm17 6v4h3v-4z" fill-rule="evenodd"/>
+    <path fill="#d48664" d="M248 117h3v11h12v3h-13v-2h-2z"/>
+    <path fill="#d85a62" d="M254 120h2v1h1v-1h2v3h-1v1h-1v1h-1v-1h-1v-1h-1z"/>
+
+    <!-- Sleeping ginger tabby -->
+    <path fill="#7a414a" d="M279 129h56v5h-56z"/>
+    <g class="tail">
+      <path fill="#bc5c37" d="M325 124h11v3h4v7h-2v5h-4v4h-7v-5h4v-4h2v-4h-8z"/>
+      <path fill="#ffb45a" d="M327 124h9v3h4v5h-4v-3h-9zm7 11h4v4h-4z"/>
+      <path fill="#ffe1a2" d="M327 138h5v5h-5z"/>
+    </g>
+    <g class="cat">
+      <path fill="#e78043" d="M295 131v-16h5v-5h6v-3h15v2h5v3h4v5h3v14z"/>
+      <path fill="#ffb960" d="M300 124v-11h5v-4h16v2h5v4h3v6h-5v3z"/>
+      <path fill="#c86337" d="M311 108h3v7h-3zm7 1h3v6h-3zm6 3h2v6h-2z"/>
+      <path fill="#ffe5b1" d="M306 126h14v4h-14z"/>
+    </g>
+    <path class="ear" fill="#ea8646" d="M284 119v-13h3v3h3v3h2v7zm15 0v-7h3v-3h3v-3h2v13z"/>
+    <path fill="#ffb25d" d="M282 117h3v-4h4v-2h13v2h4v4h3v10h-3v3h-21v-3h-3z"/>
+    <path fill="#cf673d" d="M292 111h2v5h-2zm5 0h2v5h-2zm-15 8h4v2h-4zm23 0h4v2h-4z"/>
+    <path fill="#fff0c6" d="M281 129h2v-2h7v-3h11v3h7v2h2v3h-29z"/>
+    <path fill="#512c42" d="M287 121h5v2h-5zm12 0h5v2h-5zm-5 3h3v2h-3z"/>
+    <path class="steam two" fill="#ffebce" d="M279 105h6v2h-2v2h-2v1h4v2h-6v-3h2v-2h-2z"/>
   </g>
 </svg>

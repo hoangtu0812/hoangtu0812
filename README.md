@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile.svg" width="100%" alt="Pham Hoang Tu (Ben) · Software Engineer" />
+  <img src="./assets/profile.svg" width="100%" alt="Pham Hoang Tu (Ben) · Software Engineer at a pixel art desk overlooking a moonlit bay" />
 </p>
 
 <p align="center">
@@ -8,15 +8,13 @@
   <a href="mailto:hoangtu0812@gmail.com"><img src="./assets/badges/email.svg" alt="Email" /></a>
 </p>
 
-## 👋 About Me
+## ![About Me](./assets/about-me.svg)
 
-I'm a software engineer from **Quang Ngai, Vietnam**, working at **Petrovietnam Refining and Petrochemical Corporation (BSR)**. My background is in SAP development with ABAP, CAP, and BTP.
+Hi, I'm **Ben** 👋 I'm a software engineer from **Quang Ngai, Vietnam**. I work at **Petrovietnam Refining and Petrochemical Corporation (BSR)** and have a background in SAP ABAP, CAP, and BTP.
 
-- ⚙️ I build backend services and APIs with **Go** and **Python**.
-- 🧠 I'm exploring how **large language models** can automate everyday tasks.
-- 📱 I also enjoy building web and mobile apps with **React**, **React Native**, and **Flutter**.
+I build APIs with **Go** and **Python**, explore how language models can automate everyday tasks, and enjoy making web and mobile apps.
 
-## 🛠️ Tech Stack
+## ![Tech Stack](./assets/tech-stack.svg)
 
 <!-- Brand icons from https://github.com/simple-icons/simple-icons/tree/11.15.0/icons -->
 <table>
@@ -76,9 +74,11 @@ I'm a software engineer from **Quang Ngai, Vietnam**, working at **Petrovietnam 
   </tr>
 </table>
 
-## 📚 Learning Notes (VI)
+## ![Learning Notes](./assets/learning-notes.svg)
 
-The SAP, Go, and Python projects use the same task manager to show how each stack handles permissions for users and admins.
+![6 roadmaps, 124 lessons and 6 capstone projects](./assets/learning-stats.svg)
+
+I write my learning notes in **Vietnamese**. To compare how SAP, Go, and Python handle permissions, try the first three projects. They all follow the same rules for users and admins in a task manager.
 
 | Roadmap | Topics | Practice project |
 | :--- | :--- | :--- |

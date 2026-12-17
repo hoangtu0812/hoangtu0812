@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="114" viewBox="0 0 540 57" role="img" aria-label="6 roadmaps, 124 lessons and 6 capstone projects">
+  <rect x=".5" y=".5" width="539" height="56" rx="6" fill="#151a2e" stroke="#353953"/>
+  <path stroke="#353953" d="M180 13v31m180-31v31"/>
+  <g fill="#7ee7bd" shape-rendering="crispEdges" fill-rule="evenodd">
+    <path id="six" transform="translate(82.5 8) scale(3)" d="M1 0h4v1H1v2h3v1h1v2H4v1H1V6H0V1h1zM1 4v2h3V4z"/>
+    <use href="#six" x="360"/>
+    <path transform="translate(244.5 8) scale(3)" d="M1 1h1V0h1v6h2v1H0V6h2V2H1zM6 1h1V0h3v1h1v2h-1v1H9v1H8v1h3v1H6V5h1V4h1V3h1V2h1V1H7v1H6zM12 0h1v3h2V0h1v3h1v1h-1v3h-1V4h-3z"/>
+  </g>
+  <g fill="#e0e4fa" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="11" letter-spacing="1">
+    <text x="90" y="46">ROADMAPS</text>
+    <text x="270" y="46">LESSONS</text>
+    <text x="450" y="46">CAPSTONES</text>
+  </g>
+</svg>
