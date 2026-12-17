@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 280" width="1080" height="280" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I'm Ben! Pham Hoang Tu, Software Engineer</title>
+  <desc id="desc">A lighthouse overlooks the sea at sunset on the coast of Vietnam.</desc>
+  <defs>
+    <radialGradient id="sky" cx="73%" cy="71%" r="56%" gradientTransform="translate(0 -0.71) scale(1 2)">
+      <stop stop-color="#ffb477"/>
+      <stop offset=".22" stop-color="#448f9e"/>
+      <stop offset=".55" stop-color="#154562"/>
+      <stop offset="1" stop-color="#0b2037"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff5b8"/>
+      <stop offset="1" stop-color="#ff975b"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#287e8e"/>
+      <stop offset="1" stop-color="#0a233c"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop offset=".45" stop-color="#0b2037"/>
+      <stop offset=".68" stop-color="#0b2037" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam">
+      <stop stop-color="#ffefac" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffefac" stop-opacity=".55"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1080" height="280" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="280" fill="url(#sky)"/>
+    <g fill="#ccfffa">
+      <circle cx="587" cy="46" r="1.7"/><circle cx="675" cy="29" r="1"/>
+      <circle cx="719" cy="75" r="1.2"/><circle cx="853" cy="39" r="1.4"/>
+      <circle cx="1032" cy="59" r="1"/><circle cx="1007" cy="117" r="1.6"/>
+      <path d="M636 79l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM896 97l1 4 4 1-4 1-1 4-1-4-4-1 4-1z"/>
+    </g>
+    <circle cx="789" cy="165" r="68" fill="#ffd28a" opacity=".12"/>
+    <circle cx="789" cy="165" r="53" fill="url(#sun)"/>
+    <path fill="#ffe1ac" opacity=".65" d="M690 151h82l-17 3h-51zm106 20h83l-4 2h-70zm-67 9h55l-6 2h-42z"/>
+    <path fill="#2d677a" d="M404 201V110l142 40 44-17 44 24 27 6 23 15 22-7 35 14 37 16zm414 0 40-25 23-5 29-21 52 6 66-40 52 14v71z"/>
+    <path fill="#153e56" d="M394 201v-52l110-27 94 40 46 4 37 19 25 4 22 12zm476 0 52-28 68-4 59-24 31 2v54z"/>
+    <path fill="url(#sea)" d="M0 200h1080v80H0z"/>
+    <path stroke="#73d2cd" stroke-width="2" stroke-linecap="round" opacity=".62"
+          d="M585 203h152m96 0h68m-266 12h61m19 0h22m95 9h71m-280 9h92m-52 13h20m31 15h48m47-13h44m-282 6h31"/>
+    <path stroke="#ffce89" stroke-width="3" stroke-linecap="round"
+          d="M742 202h94m-79 6h58m-76 6h27m15 0h47m-67 7h43m-27 8h40m-63 9h31m2 10h14m-33 11h15"/>
+
+    <!-- Lighthouse and headland -->
+    <path fill="url(#beam)" d="M663 10l286 62v10L663 116z"/>
+    <path fill="#f4e6ca" d="M941 91h24l10 94h-44z"/>
+    <path fill="#ee7756" d="M939 110h28l2 19h-32zm-4 39h36l2 19h-40z"/>
+    <path fill="#0b2037" opacity=".32" d="M956 91h9l10 94h-19z"/>
+    <path fill="#0b2037" d="M934 85h38v8h-38zm6-20h26v21h-26zm-4 0 17-13 17 13zm15-20h4v11h-4zm-2 54h6v9h-6zm0 36h6v9h-6z"/>
+    <path fill="#ffe49a" d="M944 69h7v13h-7zm11 0h7v13h-7z"/>
+    <path fill="#0b2037" d="M800 280l31-16 21-3 24-18 23-4 10-11-16-4-35 2 16-11 20-4 23-26 34-11 27 4 21 14 34 3 47-23v108z"/>
+    <path fill="#21566a" d="M874 215l20-4 23-26 34-11-24 15-12 18zm-22 46 24-18 23-4 23-12-11 14z"/>
+    <path fill="#0b2037" d="M0 238q210 52 389 14t311 28H0z"/>
+    <rect width="1080" height="280" fill="url(#shade)"/>
+
+    <g font-family="Arial, Helvetica, sans-serif">
+      <path d="M65 55l12 10-12 10m20 0h14" fill="none" stroke="#69e3cf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="114" y="75" font-size="28" fill="#69e3cf" font-weight="bold">Hi, I'm Ben!</text>
+      <text x="60" y="157" font-size="68" font-weight="bold" letter-spacing="-2" fill="#f8fafc">Pham Hoang Tu</text>
+      <text x="64" y="216" font-size="34" fill="#c2dfef">Software Engineer</text>
+    </g>
+  </g>
+</svg>
